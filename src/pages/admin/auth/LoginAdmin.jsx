@@ -12,7 +12,7 @@ const LoginAdmin = () => {
         e.preventDefault();
 
         try {
-            const res = await axios.post('http://127.0.0.1:8000/api/auth/login', {
+            const res = await axios.post('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/auth/login', {
                 badge,
                 password,   
             });

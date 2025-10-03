@@ -30,7 +30,7 @@ const ProjectDataTable = () => {
   const fetchProjects = async () => {
     try {
       setLoading(true);
-      const response = await axios.get('http://127.0.0.1:8000/api/project_list/list_data_project', {
+      const response = await axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/list_data_project', {
         headers: {
           'Content-Type': 'application/json',
           'Authorization': `Bearer ${token}`
@@ -69,7 +69,7 @@ const ProjectDataTable = () => {
 
     try {
       setLoading(true);
-      const response = await axios.delete(`http://127.0.0.1:8000/api/project_list/delete_project/${id}`, {
+      const response = await axios.delete(`https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/delete_project/${id}`, {
         headers: {
           'Content-Type': 'application/json',
           'Authorization': `Bearer ${token}`

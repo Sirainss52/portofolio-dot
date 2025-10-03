@@ -23,7 +23,7 @@ const EmployeeDetailModal = ({ show, handleClose, employee, handleEdit, handleDe
 
     try {
         const response = await axios.delete(
-          `http://127.0.0.1:8000/api/master_employee/delete_employee/${employee.employee_uuid}`,
+          `https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master_employee/delete_employee/${employee.employee_uuid}`,
           {
             headers: {
               'Authorization': `Bearer ${token}`,

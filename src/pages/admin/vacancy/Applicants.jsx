@@ -14,7 +14,7 @@ const ApplicantList = () => {
   useEffect(() => {
     const fetchApplicants = async () => {
       try {
-        const res = await axios.get('http://127.0.0.1:8000/api/vacancy/list_applicants', {
+        const res = await axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/vacancy/list_applicants', {
           headers: {
             'Content-Type': 'application/json',
           },data:{}

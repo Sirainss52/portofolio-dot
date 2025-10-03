@@ -90,7 +90,7 @@ const DotAIChatWidget = () => {
 
     try {
         const res = await axios.post(
-        'http://127.0.0.1:8000/api/ai_asistant/gemini_chat_view',
+        'https://tent-wrapped-flyer-hughes.trycloudflare.com/api/ai_asistant/gemini_chat_view',
         JSON.stringify({ user_input: userMessage }),
         { headers: { 'Content-Type': 'application/json' } }
         );

@@ -67,7 +67,7 @@ const ProjectPerList = () => {
   useEffect(() => {
     const fetchCategories = async () => {
       try {
-        const res = await axios.get('http://127.0.0.1:8000/api/master/master_category', {
+        const res = await axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master/master_category', {
           headers: {
             'Content-Type': 'application/json'
           }, data: {}
@@ -93,7 +93,7 @@ const ProjectPerList = () => {
 
         const res = await axios.request({
           method: 'GET',
-          url: 'http://127.0.0.1:8000/api/project_list/list_project',
+          url: 'https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/list_project',
           headers: { "Content-Type": "application/json" },
           params,
           data: {}

@@ -36,7 +36,7 @@ const DetailPerProject = () => {
 
     const fetchDetail = async () => {
       try {
-        const res = await axios.get(`http://127.0.0.1:8000/api/project_list/detail_project/${uuid}`, {
+        const res = await axios.get(`https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/detail_project/${uuid}`, {
           headers: { "Content-Type": "application/json" },data:{}
         });
         if (res.data.status_code === 200) {

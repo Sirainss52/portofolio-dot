@@ -21,7 +21,7 @@ const EmployeeList = () => {
     setLoading(true);
     try {
       const response = await axios.get(
-        'http://127.0.0.1:8000/api/master_employee/list_master_employee',
+        'https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master_employee/list_master_employee',
         {
           params: { search: filterText },
           headers: {
@@ -68,7 +68,7 @@ const EmployeeList = () => {
     setLoading(true);
     try {
       await axios.delete(
-        `http://127.0.0.1:8000/api/master_employee/delete_employee/${uuid}`,
+        `https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master_employee/delete_employee/${uuid}`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,

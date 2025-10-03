@@ -34,7 +34,7 @@ const Beranda = () => {
     };
 
     useEffect(() => {
-        axios.get('http://127.0.0.1:8000/api/master_employee/list_employee', {
+        axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master_employee/list_employee', {
         headers: {
             'Content-Type': 'application/json',
         },data: {}
@@ -48,7 +48,7 @@ const Beranda = () => {
     }, []);
 
     useEffect(() => {
-        axios.get('http://127.0.0.1:8000/api/project_list/data_project', {
+        axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/data_project', {
             headers: {
                 'Content-Type': 'application/json',
             },data: {}

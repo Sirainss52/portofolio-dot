@@ -19,7 +19,7 @@ const JobVacancy = () => {
 
   const fetchJobVacancies = async () => {
     try {
-      const response = await axios.get('http://127.0.0.1:8000/api/job_vacancy/list_job', {
+      const response = await axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/job_vacancy/list_job', {
         headers: {
           'Content-Type': 'application/json',
           'Authorization': `Bearer ${token}`
@@ -117,7 +117,7 @@ const JobVacancy = () => {
     if (!result.isConfirmed) return;
 
     try {
-      await axios.delete(`http://127.0.0.1:8000/api/job_vacancy/delete_job/${job_uuid}`, {
+      await axios.delete(`https://tent-wrapped-flyer-hughes.trycloudflare.com/api/job_vacancy/delete_job/${job_uuid}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },

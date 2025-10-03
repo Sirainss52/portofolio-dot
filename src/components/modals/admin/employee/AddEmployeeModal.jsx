@@ -16,7 +16,7 @@ const AddEmployeeModal = ({ show, handleClose, onSuccessAdd }) => {
 
   useEffect(() => {
     if (show) {
-      axios.get('http://127.0.0.1:8000/api/master/master_position', {
+      axios.get('https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master/master_position', {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',
@@ -64,7 +64,7 @@ const AddEmployeeModal = ({ show, handleClose, onSuccessAdd }) => {
       if (!result.isConfirmed) return;
 
       await axios.post(
-        'http://127.0.0.1:8000/api/master_employee/add_master_employee',
+        'https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master_employee/add_master_employee',
         formData,
         {
           headers: {

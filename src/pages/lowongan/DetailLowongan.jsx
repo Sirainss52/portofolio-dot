@@ -34,7 +34,7 @@ const DetailLowongan = () => {
     const fetchDetail = async () => {
       try {
         const res = await axios.get(
-          `http://127.0.0.1:8000/api/vacancy/detail_lowongan/${uuid}`,
+          `https://tent-wrapped-flyer-hughes.trycloudflare.com/api/vacancy/detail_lowongan/${uuid}`,
           {
             headers: {
               'Content-Type': 'application/json',
@@ -78,7 +78,7 @@ const DetailLowongan = () => {
       if (!result.isConfirmed) return;
 
       const response = await axios.post(
-        'http://127.0.0.1:8000/api/vacancy/applicants',
+        'https://tent-wrapped-flyer-hughes.trycloudflare.com/api/vacancy/applicants',
         payload
       );
 

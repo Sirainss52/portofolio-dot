@@ -34,7 +34,7 @@ const EditProjectModal = ({ show, handleClose, handleSave, project }) => {
 
         const fetchCategories = async () => {
             try {
-                const response = await axios.get("http://127.0.0.1:8000/api/master/master_category", {
+                const response = await axios.get("https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master/master_category", {
                     headers: {
                         'Content-Type': 'application/json',
                         'Authorization': `Bearer ${token}`
@@ -50,7 +50,7 @@ const EditProjectModal = ({ show, handleClose, handleSave, project }) => {
 
         const fetchTechnologies = async () => {
             try {
-                const response = await axios.get("http://127.0.0.1:8000/api/master/master_technology", {
+                const response = await axios.get("https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master/master_technology", {
                     headers: {
                         'Content-Type': 'application/json',
                         'Authorization': `Bearer ${token}`
@@ -66,7 +66,7 @@ const EditProjectModal = ({ show, handleClose, handleSave, project }) => {
 
         const fetchEmployees = async () => {
             try {
-                const response = await axios.get("http://127.0.0.1:8000/api/master/master_employee", {
+                const response = await axios.get("https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master/master_employee", {
                     headers: {
                         'Content-Type': 'application/json',
                         'Authorization': `Bearer ${token}`
@@ -82,7 +82,7 @@ const EditProjectModal = ({ show, handleClose, handleSave, project }) => {
 
         const fetchJobRelate = async () => {
             try {
-                const response = await axios.get("http://127.0.0.1:8000/api/master/master_job_relate", {
+                const response = await axios.get("https://tent-wrapped-flyer-hughes.trycloudflare.com/api/master/master_job_relate", {
                     headers: {
                         'Content-Type': 'application/json',
                         'Authorization': `Bearer ${token}`
@@ -98,7 +98,7 @@ const EditProjectModal = ({ show, handleClose, handleSave, project }) => {
 
         const fetchDetailProject = async () => {
             try {
-                const response = await axios.get(`http://127.0.0.1:8000/api/project_list/detail_project/${uuid}`, {
+                const response = await axios.get(`https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/detail_project/${uuid}`, {
                     headers: {
                         'Content-Type': 'application/json',
                     }, data: {}
@@ -166,7 +166,7 @@ const EditProjectModal = ({ show, handleClose, handleSave, project }) => {
                 if (!confirm.isConfirmed) return;
 
                 const response = await axios.post(
-                    `http://127.0.0.1:8000/api/project_list/update_project/${project.id}`,
+                    `https://tent-wrapped-flyer-hughes.trycloudflare.com/api/project_list/update_project/${project.id}`,
                     formData,
                     {
                         headers: {

@@ -58,7 +58,7 @@ const EditVacancyModal = ({ show, handleClose, vacancy, handleSave }) => {
       if (!result.isConfirmed) return;
 
       const response = await axios.post(
-        `http://127.0.0.1:8000/api/job_vacancy/update_job/${vacancy.job_uuid}`,
+        `https://tent-wrapped-flyer-hughes.trycloudflare.com/api/job_vacancy/update_job/${vacancy.job_uuid}`,
         formData,
         {
           headers: {
